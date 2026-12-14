@@ -252,7 +252,7 @@ export interface User {
 export const DEFAULT_MODELS: Record<Provider, { strong: string; fast: string; choices: string[] }> = {
   'claude-cli': { strong: 'sonnet', fast: 'haiku', choices: ['opus', 'sonnet', 'haiku'] },
   'claude-api': { strong: 'claude-sonnet-5-5', fast: 'claude-haiku-5-5', choices: ['claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5'] },
-  openai: { strong: 'gpt-5', fast: 'gpt-5-mini', choices: ['gpt-5', 'gpt-5-mini'] },
+  openai: { strong: 'gpt-5.4-mini', fast: 'gpt-5.4-mini', choices: ['gpt-5.4-mini'] },
 };
 
 export function defaultRunOptions(provider: Provider = 'claude-cli'): RunOptions {
